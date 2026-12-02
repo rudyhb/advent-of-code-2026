@@ -1,0 +1,22 @@
+# Rust / Cargo
+/target/
+
+# RustRover / JetBrains IDEs
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*.swn
+*~
+.Session.vim
+.netrwhist
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Environment / local config
+.env
+.env.local
