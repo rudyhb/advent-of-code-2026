@@ -27,6 +27,10 @@ impl DayContext {
             input.as_ref()
         }
     }
+    #[cfg(debug_assertions)]
+    pub fn debug_inputs(&self) -> Vec<&str> {
+        self.input_debug.iter().map(|i| i.as_ref()).collect()
+    }
     #[allow(dead_code)]
     pub fn set_debug(&mut self, debug: usize) {
         self.debug = Some(debug);
