@@ -17,11 +17,10 @@ impl DayContext {
         }
     }
     pub fn input(&self) -> &str {
-        if let Some(debug) = self.debug {
-            self.input_debug
-                .get(debug)
-                .map(|i| i.as_ref())
-                .expect("invalid debug input")
+        if let Some(debug) = self.debug
+            && let Some(debug) = self.input_debug.get(debug).map(|i| i.as_ref())
+        {
+            debug
         } else {
             let input = self.input.as_ref().expect("missing input file");
             input.as_ref()
@@ -35,7 +34,7 @@ impl DayContext {
     pub fn set_debug(&mut self, debug: usize) {
         self.debug = Some(debug);
     }
-    pub fn set_input_debug(&mut self, input: impl Iterator<Item = &'static str>) {
-        self.input_debug = input.map(Input::new_debug).collect();
+    pub fn set_input_debug(&mut self, input: impl IntoIterator<Item = &'static str>) {
+        self.input_debug = input.into_iter().map(Input::new_debug).collect();
     }
 }

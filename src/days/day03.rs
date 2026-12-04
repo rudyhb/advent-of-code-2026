@@ -10,27 +10,26 @@ pub struct Day;
 
 impl TDay for Day {
     fn prepare(&self, context: &mut crate::shared::context::DayContext) {
-        context.set_input_debug(
-            [
-                "\
+        context.set_input_debug([
+            "\
 #...#
 .....
 .....
 .....
 #...#",
-                "\
+            "\
 .#...
 ....#
 .....
 #....
 ...#.",
-                "\
+            "\
 ..#..
 .....
 #...#
 .....
 ..#..",
-                "\
+            "\
 ....#..
 .......
 #......
@@ -38,7 +37,7 @@ impl TDay for Day {
 ......#
 .......
 ..#....",
-                "\
+            "\
 #..#..#
 .......
 .......
@@ -46,7 +45,7 @@ impl TDay for Day {
 .......
 .......
 #..#..#",
-                "\
+            "\
 ..#....
 ....#..
 .#....#
@@ -54,13 +53,13 @@ impl TDay for Day {
 #....#.
 ..#....
 ....#..",
-                "\
+            "\
 #.###
 .##.#
 ##.##
 .#.#.
 .##.#",
-                "\
+            "\
 #######
 #######
 #######
@@ -68,9 +67,7 @@ impl TDay for Day {
 #######
 #######
 #######",
-            ]
-            .into_iter(),
-        );
+        ]);
     }
 
     fn run(&self, context: crate::shared::context::DayContext) -> anyhow::Result<()> {

@@ -7,8 +7,7 @@ pub struct Day;
 
 impl TDay for Day {
     fn prepare(&self, context: &mut DayContext) {
-        context.set_input_debug(
-            ["\
+        context.set_input_debug(["\
 57
 57
 55
@@ -30,9 +29,7 @@ impl TDay for Day {
 43
 43
 76
-"]
-            .into_iter(),
-        );
+"]);
     }
 
     fn run(&self, context: DayContext) -> anyhow::Result<()> {
