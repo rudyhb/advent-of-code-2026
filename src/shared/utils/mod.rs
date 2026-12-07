@@ -1,5 +1,7 @@
 use std::time::Instant;
 
+pub mod string_interner;
+
 pub struct Timer {
     name: String,
     start: Instant,
