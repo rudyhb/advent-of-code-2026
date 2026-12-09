@@ -69,6 +69,11 @@ pub trait GridLike: Sized {
     fn iter(&self) -> GridIterator<'_, Self> {
         GridIterator::new(self)
     }
+    fn iter_points(&self) -> impl Iterator<Item = Point<usize>> + use<Self> {
+        let len_y = self.len_y();
+        let len_x = self.len_x();
+        (0..len_y).flat_map(move |y| (0..len_x).map(move |x| Point { x, y }))
+    }
     fn iter_rows(&self) -> GridRowIterator<'_, Self> {
         GridRowIterator::new(self)
     }
