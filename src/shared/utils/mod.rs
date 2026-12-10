@@ -1,5 +1,8 @@
 use std::time::Instant;
 
+pub mod a_star;
+pub mod bfs;
+pub mod canvas;
 pub mod string_interner;
 
 pub struct Timer {
