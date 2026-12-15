@@ -11,6 +11,7 @@ pub mod day08;
 pub mod day09;
 pub mod day10;
 pub mod day11;
+pub mod day12;
 
 pub fn days() -> Vec<Box<dyn TDay>> {
     vec![
@@ -25,6 +26,7 @@ pub fn days() -> Vec<Box<dyn TDay>> {
         day09::Day.boxed(),
         day10::Day.boxed(),
         day11::Day.boxed(),
+        day12::Day.boxed(),
         //
     ]
 }
